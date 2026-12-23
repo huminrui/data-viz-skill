@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 本地测试图
+_t_*.png
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

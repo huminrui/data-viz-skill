@@ -1,0 +1,16 @@
+# data-viz 核心依赖
+matplotlib>=3.6
+numpy>=1.23
+pandas>=1.5
+
+# 聚类树 / 聚类热图（dendrogram / clustermap）
+scipy>=1.9
+
+# 可选：STL 分解（decompose(method="stl")）
+statsmodels>=0.13
+
+# 可选：真实词云渲染（未装时 vk.wordcloud 自动降级为纯 matplotlib 排布）
+wordcloud>=1.9
+
+# 可选：中文词云分词（未装时按空白/标点切分）
+jieba>=0.42
